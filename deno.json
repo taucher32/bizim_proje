@@ -1,0 +1,21 @@
+{
+    "compilerOptions": {
+        "lib": [
+            "deno.ns",
+            "deno.unstable",
+            "dom",
+            "dom.iterable",
+            "dom.asynciterable"
+        ],
+        "strict": true
+    },
+    "exclude": [
+        "node_modules",
+        "lib",
+        "android",
+        "ios",
+        "windows",
+        "linux",
+        "web"
+    ]
+}
